@@ -3,7 +3,7 @@ Este documento destaca los casos de uso e historias de usuario derivadas
 del proyecto P2Chat GUII (Graphic User Interface Implemented)
 ## Resumen
 |ID|Historia|Prioridad|Puntos
-|--|--|--|--|-
+|--|--|--|-
 |HU-01|Enviar Mensaje|Must|2
 |HU-02|Recibir Mensaje|Must|3
 |HU-03|Enviar/Recibir Archivo|Should|13
@@ -62,10 +62,10 @@ Prioridad: *Should*. Puntos: **8**
 Prioridad: *Should*. Puntos: **8**
 ## Historias divididas
 > HU-03/Envío de archivos<br>
-> \|- HU-03.1 imágenes<br>
->  --\|- HU-03.1.1 Configuración del envío de archivos regulares<br>
->  --\|- HU-03.1.2 Muestra/Compatibilidad con imágenes<br>
-> \|- HU-03.2 Documentos/Envío e interpretación de documentos<br>
+> |- HU-03.1 imágenes<br>
+> |   |- HU-03.1.1 Configuración del envío de archivos regulares<br>
+> |   \\- HU-03.1.2 Muestra/Compatibilidad con imágenes<br>
+> \\- HU-03.2 Documentos/Envío e interpretación de documentos<br>
 ## I.N.V.E.S.T.
 |Criterio|¿Se cumle?|Historias a revisar
 |--|--|-
